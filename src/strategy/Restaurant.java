@@ -7,10 +7,10 @@ public class Restaurant {
         this.cookingStrategy = cookingStrategy;
     }
 
-    public void prepareDish(String dishName) {
+    public String prepareDish(String dishName) {
         if (cookingStrategy == null) {
             throw new IllegalStateException("No cooking strategy selected!");
         }
-        cookingStrategy.cook(dishName);
+        return cookingStrategy.cook(dishName);
     }
 }

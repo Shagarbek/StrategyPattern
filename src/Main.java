@@ -5,12 +5,12 @@ public class Main {
         Restaurant restaurant = new Restaurant();
 
         restaurant.setCookingStrategy(new FryingStrategy());
-        restaurant.prepareDish("Chicken");
+        System.out.println(restaurant.prepareDish("Chicken"));
 
         restaurant.setCookingStrategy(new BoilingStrategy());
-        restaurant.prepareDish("Pasta");
+        System.out.println(restaurant.prepareDish("Pasta"));
 
         restaurant.setCookingStrategy(new BakingStrategy());
-        restaurant.prepareDish("Cake");
+        System.out.println(restaurant.prepareDish("Cake"));
     }
 }
